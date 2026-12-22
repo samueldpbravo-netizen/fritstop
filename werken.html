@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="nl-BE" class="p-werken">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>Werken bij Fritstop</title>
+<meta name="description" content="Dagverse frieten aan de Brusselsesteenweg in Gentbrugge. Zie voor je vertrekt of er nog frieten zijn en leg je portie vast.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffd21f">
+<link rel="icon" href="img/icoon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/stardos-stencil-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/karla-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/basis.css">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+<div class="demo" role="note">Voorstel / demo door Samuel, <b>geen officiële website</b> van Fritstop. <button type="button" aria-label="Melding sluiten">&times;</button></div>
+<header class="top"><div class="wrap rij"><a class="merk" href="index.html" aria-label="Frituur Fritstop, naar het begin"><span class="sjabloon">Fritstop</span></a><button type="button" class="menuknop" aria-label="Menu" aria-expanded="false"><i></i><i></i></button><nav aria-label="Menu"><a href="index.html#stand">Is er nog?</a><a href="index.html#bestel">Portie vastleggen</a><a href="index.html#langskomen">Langskomen</a><a href="werken.html">Werken</a></nav></div></header>
+<main id="inhoud">
+<section class="werk"><div class="wrap">
+<div class="kop"><h1>Bakken, scheppen, lachen</h1><p>Een frituur draait op drukke avonden. Duid aan wat je wil doen en welke avonden je kan. Je kaartje vertrekt met een sms, een cv is niet nodig.</p></div>
+<form class="twee" data-werken novalidate>
+<div>
+<fieldset><legend>Wat wil je doen?</legend><div class="rollen"><button type="button" data-w="Aan de toog" aria-pressed="false"><b>Aan de toog</b><span>Bestellingen opnemen, afrekenen, inpakken</span></button><button type="button" data-w="Aan de frietketel" aria-pressed="false"><b>Aan de frietketel</b><span>Bakken en scheppen, dat leer je hier</span></button><button type="button" data-w="In de zaal" aria-pressed="false"><b>In de zaal</b><span>Tafels afruimen en de zaak netjes houden</span></button></div></fieldset>
+<fieldset><legend>Wanneer kan je?</legend><div class="momenten" style="--delen:2"><span></span><span class="hd">Middag</span><span class="hd">Avond</span><span>Dinsdag</span><span class="leeg"></span><button type="button" data-m="dinsdag avond" aria-pressed="false" aria-label="Dinsdag avond"></button><span>Woensdag</span><button type="button" data-m="woensdag middag" aria-pressed="false" aria-label="Woensdag middag"></button><button type="button" data-m="woensdag avond" aria-pressed="false" aria-label="Woensdag avond"></button><span>Donderdag</span><button type="button" data-m="donderdag middag" aria-pressed="false" aria-label="Donderdag middag"></button><button type="button" data-m="donderdag avond" aria-pressed="false" aria-label="Donderdag avond"></button><span>Vrijdag</span><button type="button" data-m="vrijdag middag" aria-pressed="false" aria-label="Vrijdag middag"></button><button type="button" data-m="vrijdag avond" aria-pressed="false" aria-label="Vrijdag avond"></button><span>Zaterdag</span><button type="button" data-m="zaterdag middag" aria-pressed="false" aria-label="Zaterdag middag"></button><button type="button" data-m="zaterdag avond" aria-pressed="false" aria-label="Zaterdag avond"></button><span>Vakantie</span><button type="button" data-m="vakantie middag" aria-pressed="false" aria-label="Vakantie middag"></button><button type="button" data-m="vakantie avond" aria-pressed="false" aria-label="Vakantie avond"></button></div></fieldset>
+<fieldset><legend>Wie ben je?</legend><div class="velden"><label class="veld">Voornaam en naam<input name="naam" autocomplete="name"></label><label class="veld">Leeftijd<input name="leeftijd" inputmode="numeric" maxlength="2"></label><label class="veld breed">Gsm-nummer<input name="contact" type="tel" autocomplete="tel"></label><label class="veld breed">Wat neem jij altijd in de frituur?<textarea name="over" maxlength="400"></textarea></label></div></fieldset>
+</div>
+<aside class="kaartje"><div class="vel"><p class="sjabloon">Fritstop</p><dl><div><dt>Ik wil graag</dt><dd data-uit="rol"></dd></div><div><dt>Ik kan op</dt><dd data-uit="mom"></dd></div><div><dt>Naam</dt><dd data-uit="naam"></dd></div><div><dt>Over mij</dt><dd data-uit="over"></dd></div></dl></div><p data-fout role="alert" class="fout"></p><button class="knop" type="submit">Kaartje versturen</button></aside>
+</form></div></section>
+</main>
+<footer class="voet"><div class="wrap"><p class="sjabloon groot">Fritstop</p><div class="klein"><p>Fritstop BV<br>Brusselsesteenweg 753, 9050 Gentbrugge<br>Ondernemingsnummer BE 0831.269.907</p><p class="links"><a href="juridische-info.html">Juridische info</a><a href="privacy.html">Privacy</a><a href="https://www.facebook.com/fritstopbvba/" target="_blank" rel="noopener">Facebook</a></p></div></div></footer>
+<script src="js/zaak.js"></script>
+<script src="js/basis.js"></script>
+</body>
+</html>
